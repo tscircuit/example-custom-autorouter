@@ -1,6 +1,6 @@
 # tscircuit Custom Autorouter Example
 
-This is a small tscircuit project that demonstrates the undocumented custom
+This is a small tscircuit project that demonstrates the custom
 autorouter hook:
 
 ```tsx
