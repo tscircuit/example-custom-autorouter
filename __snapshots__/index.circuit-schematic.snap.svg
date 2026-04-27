@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" style="background-color: rgb(245, 241, 237)" data-real-to-screen-transform="matrix(98.6031224322,0,0,-98.6031224322,615.283483977,400.3056696795)"><style>
+              .boundary { fill: rgb(245, 241, 237); }
+              .schematic-boundary { fill: none; stroke: #fff; }
+              .component { fill: none; stroke: rgb(132, 0, 0); }
+              .chip { fill: rgb(255, 255, 194); stroke: rgb(132, 0, 0); }
+              .component-pin { fill: none; stroke: rgb(132, 0, 0); }
+              /* Basic per-trace hover fallback */
+              .trace:hover {
+                filter: invert(1);
+              }
+              .trace:hover .trace-crossing-outline {
+                opacity: 0;
+              }
+              .trace:hover .trace-junction {
+                filter: invert(1);
+              }
+              /* Net-hover highlighting: when a trace or its overlays are hovered,
+                 invert color for all traces (base + overlays) sharing the same
+                 subcircuit connectivity key. Also hide crossing outline during hover. */
+              svg:has(:is(g.trace[data-subcircuit-connectivity-map-key="undefined"], g.trace-overlays[data-subcircuit-connectivity-map-key="undefined"]):hover) :is(g.trace[data-subcircuit-connectivity-map-key="undefined"], g.trace-overlays[data-subcircuit-connectivity-map-key="undefined"]) { filter: invert(1); }
+svg:has(:is(g.trace[data-subcircuit-connectivity-map-key="undefined"], g.trace-overlays[data-subcircuit-connectivity-map-key="undefined"]):hover) g.trace-overlays[data-subcircuit-connectivity-map-key="undefined"] .trace-crossing-outline { opacity: 0; }
+              .text { font-family: sans-serif; fill: rgb(0, 150, 0); }
+              .pin-number { fill: rgb(169, 0, 0); }
+              .port-label { fill: rgb(0, 100, 100); }
+              .component-name { fill: rgb(0, 100, 100); }
+            </style><rect class="boundary" x="0" y="0" width="1200" height="600"/><g class="trace" data-layer="base" data-circuit-json-type="schematic_trace" data-schematic-trace-id="schematic_trace_0"><path d="M 181.42974527531993 370.72473294984 L 615.283483977 370.72473294984 L 615.283483977 429.88660640916 L 1049.13722267868 429.88660640916" class="trace-invisible-hover-outline" stroke="rgb(0, 150, 0)" fill="none" stroke-width="15.776499589152px" stroke-linecap="round" opacity="0" stroke-linejoin="round"/><path d="M 181.42974527531993 370.72473294984 L 615.283483977 370.72473294984 L 615.283483977 429.88660640916 L 1049.13722267868 429.88660640916" stroke="rgb(0, 150, 0)" fill="none" stroke-width="1.972062448644px" stroke-linecap="round" stroke-linejoin="round"/></g><g class="trace-overlays" data-layer="overlay" data-circuit-json-type="schematic_trace" data-schematic-trace-id="schematic_trace_0"/><g data-circuit-json-type="schematic_component" data-schematic-component-id="schematic_component_0"><rect class="component chip" x="102.54724732955992" y="351.00410846340003" width="39.44124897288009" height="98.60312243219994" stroke-width="1.972062448644px" fill="rgb(255, 255, 194)" stroke="rgb(132, 0, 0)"/><rect class="component-overlay" x="102.54724732955992" y="351.00410846340003" width="39.44124897288009" height="98.60312243219994" fill="transparent"/><text x="102.54724732955992" y="462.425636811786" fill="#006464" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="17.748562037796px" transform="rotate(0, 102.54724732955992, 462.425636811786)"></text><text x="102.54724732955992" y="338.185702547214" fill="#006464" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="17.748562037796px" transform="rotate(0, 102.54724732955992, 338.185702547214)">J_LEFT</text><line class="component-pin" x1="141.9884963024399" y1="370.72473294984" x2="181.42974527531993" y2="370.72473294984" stroke-width="1.972062448644px"/><g data-schematic-port-id="source_port_0"><rect x="179.45768282667592" y="368.752670501196" width="3.944124897288" height="3.944124897288" opacity="0"/></g><text class="pin-number" x="161.7091207888799" y="368.752670501196" style="font-family: sans-serif;" fill="rgb(169, 0, 0)" text-anchor="middle" dominant-baseline="auto" font-size="14.790468364829998px" transform="">1</text><line class="component-pin" x1="141.9884963024399" y1="390.44535743628" x2="181.42974527531993" y2="390.44535743628" stroke-width="1.972062448644px"/><g data-schematic-port-id="source_port_1"><rect x="179.45768282667592" y="388.473294987636" width="3.944124897288" height="3.944124897288" opacity="0"/></g><text class="pin-number" x="161.7091207888799" y="388.473294987636" style="font-family: sans-serif;" fill="rgb(169, 0, 0)" text-anchor="middle" dominant-baseline="auto" font-size="14.790468364829998px" transform="">2</text><line class="component-pin" x1="141.9884963024399" y1="410.16598192272" x2="181.42974527531993" y2="410.16598192272" stroke-width="1.972062448644px"/><g data-schematic-port-id="source_port_2"><rect x="179.45768282667592" y="408.193919474076" width="3.944124897288" height="3.944124897288" opacity="0"/></g><text class="pin-number" x="161.7091207888799" y="408.193919474076" style="font-family: sans-serif;" fill="rgb(169, 0, 0)" text-anchor="middle" dominant-baseline="auto" font-size="14.790468364829998px" transform="">3</text><line class="component-pin" x1="141.9884963024399" y1="429.88660640916" x2="181.42974527531993" y2="429.88660640916" stroke-width="1.972062448644px"/><g data-schematic-port-id="source_port_3"><rect x="179.45768282667592" y="427.91454396051597" width="3.944124897288" height="3.944124897288" opacity="0"/></g><text class="pin-number" x="161.7091207888799" y="427.91454396051597" style="font-family: sans-serif;" fill="rgb(169, 0, 0)" text-anchor="middle" dominant-baseline="auto" font-size="14.790468364829998px" transform="">4</text></g><g data-circuit-json-type="schematic_component" data-schematic-component-id="schematic_component_1"><rect class="component chip" x="1088.57847165156" y="351.00410846340003" width="39.441248972879976" height="98.60312243219994" stroke-width="1.972062448644px" fill="rgb(255, 255, 194)" stroke="rgb(132, 0, 0)"/><rect class="component-overlay" x="1088.57847165156" y="351.00410846340003" width="39.441248972879976" height="98.60312243219994" fill="transparent"/><text x="1088.57847165156" y="462.425636811786" fill="#006464" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="17.748562037796px" transform="rotate(0, 1088.57847165156, 462.425636811786)"></text><text x="1088.57847165156" y="338.185702547214" fill="#006464" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="17.748562037796px" transform="rotate(0, 1088.57847165156, 338.185702547214)">J_RIGHT</text><line class="component-pin" x1="1088.57847165156" y1="370.72473294984" x2="1049.13722267868" y2="370.72473294984" stroke-width="1.972062448644px"/><g data-schematic-port-id="source_port_4"><rect x="1047.165160230036" y="368.752670501196" width="3.944124897288" height="3.944124897288" opacity="0"/></g><text class="pin-number" x="1068.85784716512" y="368.752670501196" style="font-family: sans-serif;" fill="rgb(169, 0, 0)" text-anchor="middle" dominant-baseline="auto" font-size="14.790468364829998px" transform="">1</text><line class="component-pin" x1="1088.57847165156" y1="390.44535743628" x2="1049.13722267868" y2="390.44535743628" stroke-width="1.972062448644px"/><g data-schematic-port-id="source_port_5"><rect x="1047.165160230036" y="388.473294987636" width="3.944124897288" height="3.944124897288" opacity="0"/></g><text class="pin-number" x="1068.85784716512" y="388.473294987636" style="font-family: sans-serif;" fill="rgb(169, 0, 0)" text-anchor="middle" dominant-baseline="auto" font-size="14.790468364829998px" transform="">2</text><line class="component-pin" x1="1088.57847165156" y1="410.16598192272" x2="1049.13722267868" y2="410.16598192272" stroke-width="1.972062448644px"/><g data-schematic-port-id="source_port_6"><rect x="1047.165160230036" y="408.193919474076" width="3.944124897288" height="3.944124897288" opacity="0"/></g><text class="pin-number" x="1068.85784716512" y="408.193919474076" style="font-family: sans-serif;" fill="rgb(169, 0, 0)" text-anchor="middle" dominant-baseline="auto" font-size="14.790468364829998px" transform="">3</text><line class="component-pin" x1="1088.57847165156" y1="429.88660640916" x2="1049.13722267868" y2="429.88660640916" stroke-width="1.972062448644px"/><g data-schematic-port-id="source_port_7"><rect x="1047.165160230036" y="427.91454396051597" width="3.944124897288" height="3.944124897288" opacity="0"/></g><text class="pin-number" x="1068.85784716512" y="427.91454396051597" style="font-family: sans-serif;" fill="rgb(169, 0, 0)" text-anchor="middle" dominant-baseline="auto" font-size="14.790468364829998px" transform="">4</text></g><g class="schematic-port-hover" data-schematic-port-id="source_port_0"><circle cx="181.42974527531993" cy="370.72473294984" r="3.944124897288" fill="red" opacity="0"/></g><g class="schematic-port-hover" data-schematic-port-id="source_port_1"><circle cx="181.42974527531993" cy="390.44535743628" r="3.944124897288" fill="red" opacity="0"/></g><g class="schematic-port-hover" data-schematic-port-id="source_port_2"><circle cx="181.42974527531993" cy="410.16598192272" r="3.944124897288" fill="red" opacity="0"/></g><g class="schematic-port-hover" data-schematic-port-id="source_port_3"><circle cx="181.42974527531993" cy="429.88660640916" r="3.944124897288" fill="red" opacity="0"/></g><g class="schematic-port-hover" data-schematic-port-id="source_port_4"><circle cx="1049.13722267868" cy="370.72473294984" r="3.944124897288" fill="red" opacity="0"/></g><g class="schematic-port-hover" data-schematic-port-id="source_port_5"><circle cx="1049.13722267868" cy="390.44535743628" r="3.944124897288" fill="red" opacity="0"/></g><g class="schematic-port-hover" data-schematic-port-id="source_port_6"><circle cx="1049.13722267868" cy="410.16598192272" r="3.944124897288" fill="red" opacity="0"/></g><g class="schematic-port-hover" data-schematic-port-id="source_port_7"><circle cx="1049.13722267868" cy="429.88660640916" r="3.944124897288" fill="red" opacity="0"/></g><path class="net-label" d="
+    M 398.35661462615997,370.72473294984
+    L 387.70747740348236,365.4001643385012
+    L 387.70747740348236,128.7000821692574
+    L 409.0057518488376,128.7000821692574
+    L 409.0057518488376,365.4001643385012
+    Z
+  " fill="rgba(255, 255, 255, 0.6)" stroke="rgb(132, 0, 0)" stroke-width="1.972062448644px"/><text class="net-label-text" x="398.35661462615997" y="361.85045193094203" fill="rgb(132, 0, 0)" text-anchor="start" dominant-baseline="central" font-family="sans-serif" font-variant-numeric="tabular-nums" font-size="17.748562037796px" transform="rotate(-90 398.35661462615997 361.85045193094203)">J_LEFT_pin1/J_RIGHT_pin4</text><path class="net-label" d="
+    M 181.42974527531993,390.44535743628
+    L 186.75431388665874,379.7962202136024
+    L 423.4543960559025,379.7962202136024
+    L 423.4543960559025,401.0944946589576
+    L 186.75431388665874,401.0944946589576
+    Z
+  " fill="rgba(255, 255, 255, 0.6)" stroke="rgb(132, 0, 0)" stroke-width="1.972062448644px"/><text class="net-label-text" x="190.30402629421792" y="390.44535743628" fill="rgb(132, 0, 0)" text-anchor="start" dominant-baseline="central" font-family="sans-serif" font-variant-numeric="tabular-nums" font-size="17.748562037796px" transform="">J_LEFT_pin2/J_RIGHT_pin3</text><path class="net-label" d="
+    M 1049.13722267868,410.16598192272
+    L 1043.8126540673413,420.8151191453976
+    L 807.1125718980974,420.81511914539755
+    L 807.1125718980974,399.5168447000424
+    L 1043.8126540673413,399.5168447000424
+    Z
+  " fill="rgba(255, 255, 255, 0.6)" stroke="rgb(132, 0, 0)" stroke-width="1.972062448644px"/><text class="net-label-text" x="1040.262941659782" y="410.16598192272" fill="rgb(132, 0, 0)" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-variant-numeric="tabular-nums" font-size="17.748562037796px" transform="">J_LEFT_pin2/J_RIGHT_pin3</text><path class="net-label" d="
+    M 181.42974527531993,410.16598192272
+    L 186.75431388665874,399.5168447000424
+    L 423.4543960559025,399.5168447000424
+    L 423.4543960559025,420.8151191453976
+    L 186.75431388665874,420.8151191453976
+    Z
+  " fill="rgba(255, 255, 255, 0.6)" stroke="rgb(132, 0, 0)" stroke-width="1.972062448644px"/><text class="net-label-text" x="190.30402629421792" y="410.16598192272" fill="rgb(132, 0, 0)" text-anchor="start" dominant-baseline="central" font-family="sans-serif" font-variant-numeric="tabular-nums" font-size="17.748562037796px" transform="">J_LEFT_pin3/J_RIGHT_pin2</text><path class="net-label" d="
+    M 1049.13722267868,390.44535743628
+    L 1043.8126540673413,401.0944946589576
+    L 807.1125718980974,401.09449465895756
+    L 807.1125718980974,379.7962202136024
+    L 1043.8126540673413,379.7962202136024
+    Z
+  " fill="rgba(255, 255, 255, 0.6)" stroke="rgb(132, 0, 0)" stroke-width="1.972062448644px"/><text class="net-label-text" x="1040.262941659782" y="390.44535743628" fill="rgb(132, 0, 0)" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-variant-numeric="tabular-nums" font-size="17.748562037796px" transform="">J_LEFT_pin3/J_RIGHT_pin2</text><path class="net-label" d="
+    M 181.42974527531993,429.88660640916
+    L 186.75431388665874,419.2374691864824
+    L 423.4543960559025,419.2374691864824
+    L 423.4543960559025,440.5357436318376
+    L 186.75431388665874,440.5357436318376
+    Z
+  " fill="rgba(255, 255, 255, 0.6)" stroke="rgb(132, 0, 0)" stroke-width="1.972062448644px"/><text class="net-label-text" x="190.30402629421792" y="429.88660640916" fill="rgb(132, 0, 0)" text-anchor="start" dominant-baseline="central" font-family="sans-serif" font-variant-numeric="tabular-nums" font-size="17.748562037796px" transform="">J_LEFT_pin4/J_RIGHT_pin1</text><path class="net-label" d="
+    M 1049.13722267868,370.72473294984
+    L 1043.8126540673413,381.3738701725176
+    L 807.1125718980974,381.37387017251757
+    L 807.1125718980974,360.0755957271624
+    L 1043.8126540673413,360.0755957271624
+    Z
+  " fill="rgba(255, 255, 255, 0.6)" stroke="rgb(132, 0, 0)" stroke-width="1.972062448644px"/><text class="net-label-text" x="1040.262941659782" y="370.72473294984" fill="rgb(132, 0, 0)" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-variant-numeric="tabular-nums" font-size="17.748562037796px" transform="">J_LEFT_pin4/J_RIGHT_pin1</text></svg>
